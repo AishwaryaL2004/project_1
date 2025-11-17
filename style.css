@@ -1,0 +1,65 @@
+/* Background */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a88e5, #8d52e9);
+    font-family: Arial, sans-serif;
+}
+
+/* Card */
+.profile-card {
+    background: #fff;
+    width: 380px;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Profile Image */
+.profile-img {
+    width: 120px;
+    border-radius: 50%;
+    border: 5px solid #6a88e5;
+    margin-bottom: 20px;
+}
+
+/* Name */
+h2 {
+    margin: 10px 0;
+    font-size: 28px;
+    color: #222;
+}
+
+/* Description */
+.description {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 10px 18px;
+    border: 2px solid #6a88e5;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #6a88e5;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6a88e5;
+    color: #fff;
+}
